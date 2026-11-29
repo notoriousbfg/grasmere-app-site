@@ -4,13 +4,13 @@
     <title>Grasmere</title>
     <link>https://grasmere.app/</link>
     <item>
-      <title>Grasmere 1.6.1</title>
-      <pubDate>Wed, 25 Nov 2026 16:38:25 +0000</pubDate>
-      <sparkle:version>46</sparkle:version>
-      <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
+      <title>Grasmere 1.6.2</title>
+      <pubDate>Sun, 29 Nov 2026 12:00:29 +0000</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.6.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <sparkle:releaseNotesLink>https://grasmere.app/whats-new.html</sparkle:releaseNotesLink>
-      <enclosure url="https://github.com/notoriousbfg/grasmere-app-site/releases/download/v1.6.1-46/Grasmere-1.6.1-46.dmg" type="application/x-apple-diskimage" sparkle:edSignature="ogUBmE9WUHhJ61fcwV9cuszPoOqADM+BBEsXxoAOwvM5oR67VjbMIYLJOYNew8EjNOOPLnQ1+4N3WpWlku15Ag==" length="32071326" />
+      <enclosure url="https://github.com/notoriousbfg/grasmere-app-site/releases/download/v1.6.2-47/Grasmere-1.6.2-47.dmg" type="application/x-apple-diskimage" sparkle:edSignature="OHQzDM/bt8DzvpsU6RjhanVHdB0/r6iRZgPlLP1O6h8hXDxVXl2++AzEcP07t9/H2loVnBFmWOnBqTUqhXiUCg==" length="32595741" />
     </item>
   </channel>
 </rss>
